@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlousPay v13.3 — سياسة الخصوصية / Privacy Policy</title>
+<style>
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-arabic-400.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC}
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-latin-400.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-arabic-600.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC}
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-latin-600.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-arabic-700.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFC}
+  @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("./fonts/ibm-plex-sans-arabic-latin-700.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+  body{font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.7;background:#f4f6f5;color:#1b2a26;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+  .card{background:#fff;border:1px solid #e1e8e5;border-radius:16px;padding:18px;margin-bottom:14px}
+  h1,h2{color:#047857;margin-top:0;font-weight:700} a{color:#047857;font-weight:600;text-decoration:none}
+  .ver{font-size:.82rem;opacity:.6;margin-top:-8px;margin-bottom:16px}
+  ul{padding-inline-start:20px;margin:8px 0 0} li{margin-bottom:6px}
+  @media (prefers-color-scheme:dark){body{background:#0f1715;color:#e8f0ed}.card{background:#18231f;border-color:#27362f}h1,h2,a{color:#34d399}}
+</style>
+</head>
+<body>
+<p><a href="./index.html">← العودة إلى FlousPay / Back to FlousPay</a></p>
+<h1>سياسة الخصوصية وحماية البيانات — Privacy Policy</h1>
+<div class="ver">FlousPay v13.3</div>
+
+<div class="card">
+  <h2>1. بياناتك على جهازك أولاً (Local-First &amp; E2EE)</h2>
+  <p>تُحفظ جميع بياناتك المالية (الحسابات، العمليات، الديون، الأهداف، الإعدادات، وصور الفواتير) داخل جهازك في قاعدة <strong>IndexedDB</strong>. وعند تفعيل القفل والأمان، تُشفَّر محلياً بخوارزمية <strong>AES-256-GCM</strong> ومفاتيح مشتقة عبر <strong>PBKDF2-SHA256</strong> أو <strong>HKDF-SHA256</strong>.</p>
+  <p dir="ltr" style="text-align:left"><strong>Zero-Knowledge:</strong> All financial data lives locally first. When locked, records and attachments are encrypted client-side with <strong>AES-256-GCM</strong> before storage or optional cloud sync.</p>
+</div>
+
+<div class="card">
+  <h2>2. المزامنة السحابية الاختيارية ومفتاح الاسترداد</h2>
+  <p>المزامنة السحابية معطّلة افتراضياً ولا تعمل إلا إذا فعّلتها أنت. عند التفعيل لا يغادر جهازك سوى النص المشفّر، ولا يستطيع FlousPay ولا Google/Firebase قراءة أرقامك. احتفظ دائماً بمفتاح الاسترداد (Recovery Key) لأنه الوحيد القادر على فك التشفير عند نسيان الرمز.</p>
+</div>
+
+<div class="card">
+  <h2>3. لا إعلانات ولا تتبع — واتصالات مجهولة محدودة فقط</h2>
+  <p>لا يحتوي التطبيق على أي إعلانات أو أدوات تتبع أو تحليلات سلوكية. الاتصال بالإنترنت يقتصر فقط على:</p>
+  <ul>
+    <li><strong>أسعار الصرف العامة:</strong> عبر <code>open.er-api.com</code> (أو بديل <code>fawazahmed0</code>) بإرسال رمز العملة فقط.</li>
+    <li><strong>معامل غلاء المعيشة (PPP):</strong> عبر بيانات البنك الدولي العامة <code>api.worldbank.org</code> بإرسال رمز الدولة فقط.</li>
+    <li><strong>المزامنة السحابية:</strong> فقط عند تفعيلها من طرفك.</li>
+  </ul>
+  <p dir="ltr" style="text-align:left">No ads, analytics, or tracking. Network calls are strictly limited to public FX rates (currency code only), World Bank PPP lookup (country code only), and optional encrypted sync.</p>
+</div>
+
+<div class="card">
+  <h2>4. حقوقك الكاملة (القانون 09-08 و GDPR)</h2>
+  <ul>
+    <li><strong>النقل والتصدير:</strong> صدّر جميع بياناتك بصيغة JSON أو CSV في أي وقت من «التقارير والنسخ الاحتياطي».</li>
+    <li><strong>الحذف النهائي:</strong> امسح بياناتك المحلية أو خزنتك السحابية نهائياً متى شئت.</li>
+  </ul>
+</div>
+</body>
+</html>
